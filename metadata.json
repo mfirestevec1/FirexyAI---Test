@@ -1,0 +1,5 @@
+{
+  "name": "FirexyAI o1 mini",
+  "description": "A simple and elegant chatbot powered by the Gemini API, allowing users to have interactive conversations with an AI.",
+  "requestFramePermissions": []
+}
